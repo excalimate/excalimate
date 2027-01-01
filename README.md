@@ -137,7 +137,7 @@ See [mcp-server/README.md](mcp-server/README.md) for the full tool reference and
 
 ### AI Skills (Optional)
 
-Excalimate ships with **16 specialized skills** that teach AI agents how to create specific diagram types (architecture diagrams, flowcharts, sequence diagrams, etc.) with proper animation patterns. Skills dramatically improve output quality.
+Excalimate ships with **17 specialized skills** that teach AI agents how to create specific diagram types (architecture diagrams, flowcharts, sequence diagrams, etc.) with proper animation patterns. Skills dramatically improve output quality.
 
 **GitHub Copilot (recommended):**
 
@@ -147,9 +147,9 @@ npx skills add https://github.com/excalimate/excalimate
 
 **Manual installation (any agent):**
 
-Copy the `skills/` directory into your project, or point your agent's skill/context configuration to the skill files. Each skill is a standalone `SKILL.md` file that can be loaded as context.
+Copy the `skills/` directory into your project, or point your agent's skill/context configuration to the skill files. Each skill is a standalone `SKILL.md` file that can be loaded as context, except `excalimate-cli`, which also needs its `scripts/` directory.
 
-**Available skills:** `excalimate-core` · `animated-presentations` · `animation-patterns` · `architecture-diagrams` · `comparison-diagrams` · `data-pipelines` · `diagram-theming` · `er-diagrams` · `explainer-animations` · `export-optimization` · `flowcharts` · `mind-maps` · `network-topologies` · `org-charts` · `sequence-diagrams` · `timeline-roadmaps`
+**Available skills:** `excalimate-core` · `excalimate-cli` · `animated-presentations` · `animation-patterns` · `architecture-diagrams` · `comparison-diagrams` · `data-pipelines` · `diagram-theming` · `er-diagrams` · `explainer-animations` · `export-optimization` · `flowcharts` · `mind-maps` · `network-topologies` · `org-charts` · `sequence-diagrams` · `timeline-roadmaps`
 
 ## Usage
 
@@ -182,7 +182,7 @@ excalimate/
 │   ├── animation-core/         # Shared deterministic action compiler/runtime
 │   ├── player-runtime/         # Hosted player package, sanitizer, playback
 │   └── export-runtime/         # Unified export sampling and workers
-├── skills/                     # AI skill definitions (16 skills)
+├── skills/                     # AI skill definitions (17 skills)
 └── docs/                       # Design guidelines, plans
 ```
 
