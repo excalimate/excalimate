@@ -6,7 +6,8 @@
   "type": "module",
   "workspaces": [
     "packages/*",
-    "mcp-server"
+    "mcp-server",
+    "skills/excalimate-cli/scripts"
   ],
   "scripts": {
     "dev": "vite",
